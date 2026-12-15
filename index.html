@@ -7,10 +7,12 @@
 <link rel="stylesheet" href="https://portal.nilsdigital.com/smooth-load.css">
 <script src="https://portal.nilsdigital.com/smooth-load.js"></script>
 <script>if (window.SL) SL.pre(['.hero h1', '.lede'], []);</script>
-<title>Text updates | Little Hammies</title>
+<title>Register | Little Hammies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;800;900&display=swap">
 <link rel="icon" type="image/png" href="https://portal.nilsdigital.com/lab/little-hammies/img/favicon-192.png">
 <style>
-:root{--c:#23537e;--ink:#14171c;--muted:#5b6370;--line:#dfe3ea;--bg:#f5f6f8}
+:root{--c:#f1582b;--ink:#14171c;--muted:#5b6370;--line:#dfe3ea;--bg:#f5f6f8}
 *{box-sizing:border-box}
 body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff}
 a{color:var(--c)}
@@ -43,50 +45,55 @@ footer{border-top:1px solid var(--line);background:var(--bg);font-size:15px;colo
 footer .wrap{padding:24px 16px}
 footer a{display:inline-block;padding:10px 12px 10px 0}
 @media (max-width:820px){.grid{grid-template-columns:1fr}.wrap{padding:28px 16px}.bar nav{margin-left:0;width:100%}}
+body{font-family:'Rubik',system-ui,sans-serif;font-weight:500;color:#231f20}a{color:#23537e}.bar img.wide{height:44px}.bar nav a{color:#231f20}.hero{background:#fffbe0}h1,h2,h3{font-weight:900;text-transform:uppercase;letter-spacing:.01em}h1{color:#231f20}.lede{color:#57514f}.progs{display:grid;gap:12px;margin-top:8px}.prog{background:#fff;border:2px solid #231f20;border-radius:14px;box-shadow:4px 4px 0 #231f20;padding:14px 16px}.prog h3{margin:0 0 4px;font-size:18px}.prog p{margin:0;color:#57514f}.prog .price{color:#231f20;font-weight:800;margin-top:4px}.card{border:2px solid #231f20;border-radius:16px;box-shadow:6px 6px 0 #231f20}.card h2{font-size:24px}button{background:#f1582b;color:#231f20;border:2px solid #231f20;border-radius:999px;box-shadow:4px 4px 0 #231f20;font-weight:800}button:active{transform:translate(2px,2px);box-shadow:none}fieldset.picks{border:0;padding:0;margin:12px 0 0}fieldset.picks legend{padding:0;margin-bottom:6px}.pick{display:inline-flex;margin:0 6px 8px 0;cursor:pointer}.pick input{position:absolute;opacity:0;width:1px;height:1px}.pick span{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:2px solid #231f20;border-radius:999px;background:#fff;font-size:15px;font-weight:600}.pick input:checked+span{background:#fcee21}.pick input:focus-visible+span{outline:3px solid #23537e;outline-offset:2px}footer{background:#231f20;color:#fffbe0}footer a{color:#fcee21}footer b{color:#fff}
 </style>
 </head>
 <body>
-<header><div class="bar"><a href="./"><img src="https://portal.nilsdigital.com/lab/little-hammies/img/favicon-192.png" alt="Little Hammies"></a><b>Little Hammies</b>
-<nav><a href="./">Home</a><a href="privacy/">Privacy Policy</a><a href="terms/">Terms</a></nav></div></header>
+<header><div class="bar"><a href="./"><img src="https://portal.nilsdigital.com/lab/little-hammies/img/brand/little-hammies-horizontal.webp" alt="Little Hammies" class="wide"></a>
+<nav><a href="./">Register</a><a href="privacy/">Privacy Policy</a><a href="terms/">Terms</a></nav></div></header>
 <section class="hero"><div class="wrap grid">
 <div>
-<h1>Get updates from Little Hammies by text</h1>
-<p class="lede">Little Hammies runs an after-school Bike Club at elementary schools around Birmingham, plus learn-to-ride lessons, kids&#x27; bike races, camps and birthday parties.</p>
-<div class="what"><b>If you sign up, we may text you about</b><ul><li>A reminder the day before your rider&#x27;s Bike Club class</li><li>Weather updates, rainouts and makeup days</li><li>Sign-up, payment and waiver confirmations</li><li>Replies to a question you sent us</li><li>A request to leave us a review</li></ul>
-<p>Texting is optional. You can use our services without it, and you can stop at any time by replying STOP.</p></div>
+<h1>Register your rider</h1>
+<p class="lede">Getting more kids on bikes around Birmingham: an after-school Bike Club at elementary schools, learn-to-ride lessons, kids&#x27; races, bike camps and birthday parties.</p>
+<div class="progs"><div class="prog"><h3>Bike Club</h3><p class="when">After school at Creek View (Tuesdays), Meadow View (Wednesdays), Mt. Laurel (Thursdays) and Riverchase (Thursdays) elementary schools</p><p class="price">$110 a month, plus $25 a month to rent a bike</p></div><div class="prog"><h3>Private Learn to Ride lessons</h3><p class="price">$119 an hour</p></div><div class="prog"><h3>Kid Bike Camps</h3><p class="when">During school breaks, one day or the whole week</p><p class="price">$60 a day</p></div><div class="prog"><h3>Kids&#x27; bike races</h3><p class="when">13 races a year</p><p class="price">$18 per rider</p></div><div class="prog"><h3>Bike Birthdays</h3><p>Ask us for dates.</p></div></div>
 </div>
-<div class="card"><h2>Sign up</h2>
+<div class="card" id="start"><h2>Save a spot</h2>
+<p class="fine" style="margin:0 0 4px">Tell us who is riding and we will be in touch to finish the sign-up.</p>
 <form id="f" novalidate>
-<label class="f" for="n">Name</label><input id="n" name="name" type="text" autocomplete="name" required>
+<label class="f" for="n">Parent name</label><input id="n" name="name" type="text" autocomplete="name" required>
 <label class="f" for="p">Mobile phone</label><input id="p" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
 <label class="f" for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required>
-<label class="ck"><input type="checkbox" name="sms_service"> <span>I agree to receive text messages from Klein Designs LLC about my enquiry, bookings and account at the number above. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help.</span></label>
-<label class="ck"><input type="checkbox" name="sms_marketing"> <span>I also agree to receive occasional offers and news by text from Klein Designs LLC. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help.</span></label>
-<button type="submit">Send</button>
-<p class="fine">Agreeing to texts is not required to contact us or to buy anything. See our <a href="privacy/">Privacy Policy</a> and <a href="terms/">Terms and Conditions</a>.</p>
+<label class="f" for="r">Rider's first name</label><input id="r" name="rider" type="text" autocomplete="off">
+<fieldset class="picks"><legend class="f">What are you signing up for?</legend><label class="pick"><input type="radio" name="program" value="Bike Club at Creek View" required><span>Bike Club at Creek View</span></label><label class="pick"><input type="radio" name="program" value="Bike Club at Meadow View"><span>Bike Club at Meadow View</span></label><label class="pick"><input type="radio" name="program" value="Bike Club at Mt. Laurel"><span>Bike Club at Mt. Laurel</span></label><label class="pick"><input type="radio" name="program" value="Bike Club at Riverchase"><span>Bike Club at Riverchase</span></label><label class="pick"><input type="radio" name="program" value="A private Learn to Ride lesson"><span>A private Learn to Ride lesson</span></label><label class="pick"><input type="radio" name="program" value="A Kid Bike Camp"><span>A Kid Bike Camp</span></label><label class="pick"><input type="radio" name="program" value="A race"><span>A race</span></label><label class="pick"><input type="radio" name="program" value="A Bike Birthday"><span>A Bike Birthday</span></label></fieldset>
+<label class="ck"><input type="checkbox" name="sms_service"> <span>I agree to receive text messages from Klein Designs LLC (Little Hammies) about my sign-up, class reminders, weather changes and my account at the number above. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help.</span></label>
+<label class="ck"><input type="checkbox" name="sms_marketing"> <span>I also agree to receive occasional news about races, camps and events by text from Klein Designs LLC (Little Hammies). Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help.</span></label>
+<button type="submit">Save my spot</button>
+<p class="fine">Agreeing to texts is not required to sign up or to buy anything. See our <a href="privacy/">Privacy Policy</a> and <a href="terms/">Terms and Conditions</a>.</p>
 </form>
-<p class="ok" id="ok" role="status">Thank you. We have your details and will be in touch.</p>
+<p class="ok" id="ok" role="status">Thank you. We have your details and will be in touch to finish your sign-up.</p>
 </div>
 </div></section>
 <script>if (window.SL) SL.go();</script>
 <section><div class="wrap doc">
 <h2>About Little Hammies</h2>
-<p>Little Hammies runs an after-school Bike Club at elementary schools around Birmingham, plus learn-to-ride lessons, kids&#x27; bike races, camps and birthday parties.</p>
-<p>Klein Designs LLC<br>6124 Double Oak Way, Birmingham, AL 35242<br>Phone <a href="tel:+12058589265">(205) 858-9265</a><br>Email <a href="mailto:max@littlehammies.com">max@littlehammies.com</a></p>
+<p>Little Hammies has been getting kids on bikes around Birmingham since 2019. Bike Club meets after school at elementary schools, and riders join our races, camps and the Adventure Race through the year.</p>
+<p>Klein Designs LLC, doing business as Little Hammies<br>6124 Double Oak Way, Birmingham, AL 35242<br>Phone <a href="tel:+12058589265">(205) 858-9265</a><br>Email <a href="mailto:max@littlehammies.com">max@littlehammies.com</a><br>Website <a href="https://littlehammies.com">littlehammies.com</a></p>
 </div></section>
 <script>
 (function () {
   var cfg = {"url": "https://kwnwrfdymhjpgthwovia.supabase.co/functions/v1/lead-notify", "client_id": "034", "test": ["portal.nilsdigital.com", "nils-digital-com.github.io", "localhost", "127.0.0.1"]}, f = document.getElementById('f');
   f.addEventListener('submit', function (ev) {
     ev.preventDefault();
-    if (!f.name.value.trim() || !f.phone.value.trim() || !f.email.value.trim()) { (f.name.value.trim() ? (f.phone.value.trim() ? f.email : f.phone) : f.name).focus(); return; }
+    var pick = f.querySelector('input[name=program]:checked');
+    var miss = !f.name.value.trim() ? f.name : !f.phone.value.trim() ? f.phone : !f.email.value.trim() ? f.email : !pick ? f.querySelector('input[name=program]') : null;
+    if (miss) { miss.focus(); return; }
     var done = function () { f.style.display = 'none'; document.getElementById('ok').style.display = 'block'; };
     var test = cfg.test.indexOf(location.hostname) !== -1 || !cfg.client_id;
     if (test) return done();   // previews and unlinked sites never post
     fetch(cfg.url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({
       client_id: cfg.client_id, name: f.name.value.trim(), phone: f.phone.value.trim(), email: f.email.value.trim(),
-      page_url: location.href, source: 'text sign-up',
-      answers: { sms_service: f.sms_service.checked ? 'yes' : 'no', sms_marketing: f.sms_marketing.checked ? 'yes' : 'no' } }) }).then(done, done);
+      page_url: location.href, source: 'register site',
+      answers: { program: pick.value, rider_first_name: f.rider.value.trim(), sms_service: f.sms_service.checked ? 'yes' : 'no', sms_marketing: f.sms_marketing.checked ? 'yes' : 'no' } }) }).then(done, done);
   });
 })();
 </script>
